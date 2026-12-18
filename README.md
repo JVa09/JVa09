@@ -4,7 +4,7 @@
   <p>
     <a href="https://jva09.github.io/jayvee-art-portfolio/">Portfolio</a> •
     <a href="https://instagram.com/jayveealicando_2">Instagram</a> •
-    <a href="mailto:hello@jayveealicando.com">Email</a>
+    <a href="mailto:hello@alicandojayvee@gmail.com">Email</a>
   </p>
 </div>
 <div align="center">
@@ -14,9 +14,6 @@
   </a>
   <a href="https://instagram.com/jayveealicando_2">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://tiktok.com/@YOUR_TIKTOK_HANDLE">
-    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
   </a>
   <a href="mailto:hello@jayveealicando.com">
     <img src="https://img.shields.io/badge/Email-242220?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
