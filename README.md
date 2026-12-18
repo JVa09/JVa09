@@ -41,10 +41,9 @@
   <img src="https://github-readme-stats.vercel.app/api?username=JVa09&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JVa09&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
+
 ### 🚀 Latest Project
 
-**[Jayvee Alicando — Art Portfolio](https://jva09.github.io/jayvee-art-portfolio/)**  
-A minimal digital & traditional art gallery built with HTML, Tailwind CSS, and JavaScript, featuring category filters, a dark mode toggle, a lightbox preview, and dynamic JSON loading via GitHub Pages.
-
-- **Live Site:** [jva09.github.io/jayvee-art-portfolio](https://jva09.github.io/jayvee-art-portfolio/)
-- **Source Code:** [github.com/JVa09/jayvee-art-portfolio](https://github.com/JVa09/jayvee-art-portfolio)
+<a href="https://github.com/JVa09/jayvee-art-portfolio">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JVa09&repo=jayvee-art-portfolio&theme=tokyonight" alt="jayvee-art-portfolio" />
+</a>
